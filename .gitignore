@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# PyCharm
+.idea/
+
+# Training output (keep the folders, not every run)
+runs/*
+!runs/.gitkeep
+models/*
+!models/.gitkeep
+# The final checkpoint must be in the repo: un-ignore it explicitly, e.g.
+# !models/best.pt
+results/videos/*
+!results/videos/.gitkeep

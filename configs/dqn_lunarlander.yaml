@@ -1,0 +1,36 @@
+# All hyperparameters for the DQN on LunarLander-v3 in one place.
+# Starting values are common choices for DQN on LunarLander; tune them in Sprint 3.
+
+env:
+  id: LunarLander-v3
+  seed: 0
+
+network:
+  hidden_sizes: [128, 128]
+
+training:
+  episodes: 1000
+  max_steps_per_episode: 1000
+  gamma: 0.99              # discount factor
+  learning_rate: 0.0005
+  batch_size: 64
+  buffer_size: 100000
+  learning_starts: 1000    # transitions collected before the first update
+  train_every: 4           # env steps between gradient updates
+  target_update_every: 1000  # env steps between target-network syncs
+  grad_clip: 10.0
+
+exploration:
+  epsilon_start: 1.0
+  epsilon_end: 0.01
+  epsilon_decay_steps: 100000
+
+evaluation:
+  episodes: 100
+  seed_start: 1000         # evaluation seeds: seed_start .. seed_start + episodes - 1
+  solved_score: 200
+
+logging:
+  run_dir: runs
+  model_dir: models
+  results_dir: results

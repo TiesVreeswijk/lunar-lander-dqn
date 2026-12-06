@@ -1,0 +1,11 @@
+# PyTorch with CUDA 12.8 (needed for the RTX 5060 Ti). Install it first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.7
+
+gymnasium[box2d]>=1.0
+numpy
+matplotlib
+tensorboard
+pyyaml
+moviepy        # used by gymnasium's RecordVideo wrapper
+pytest
